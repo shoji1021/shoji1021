@@ -26,12 +26,10 @@
 
 開くと OS が起動して、雨が降ります。ふつうのプロフィールサイトに見えて、あちこちに仕掛けがあります。
 
-| キー | できること |
-| :-- | :-- |
-| <kbd>Ctrl</kbd> + <kbd>K</kbd> | コマンドパレット。どのページへも飛べます |
-| <kbd>T</kbd> | ターミナル。`help` でコマンドの一覧が出ます |
-| <kbd>?</kbd> | キーボードショートカットの一覧 |
-| <kbd>?</kbd> <kbd>?</kbd> <kbd>?</kbd> … | 30 年以上受け継がれている、あの隠しコマンドも効きます |
+- <kbd>Ctrl</kbd> + <kbd>K</kbd>：コマンドパレット。どのページへも飛べます
+- <kbd>T</kbd>：ターミナル。`help` でコマンドの一覧が出ます
+- <kbd>?</kbd>：キーボードショートカットの一覧
+- <kbd>?</kbd> <kbd>?</kbd> <kbd>?</kbd> <kbd>?</kbd>：30 年以上受け継がれている、あの隠しコマンドも効きます
 
 > **このサイトには、フラグが 10 個隠してあります。**<br>
 > 隠し場所は、ソース・HTTP ヘッダー・404 ページ・ターミナルの中…。集めると隠しテーマが解放され、全部見つけると証明書が出ます。<br>
@@ -46,13 +44,13 @@
 <details>
 <summary><code>guest@shoji:~$ cat about.txt</code></summary>
 
-| | |
-| :-- | :-- |
-| 職業 | 元IT科高校生 |
-| 特技 | Offensive Security・WEB開発・効率化ツール開発 |
-| 好物 | Coffee・ラーメン |
-| 使用言語 | Python, Java, Rust, PHP, TypeScript, JavaScript, HTML, CSS など |
-| 好きなOS | Kali Linux |
+```text
+職業: 元IT科高校生
+特技: Offensive Security・WEB開発・効率化ツール開発
+好物: Coffee・ラーメン
+使用言語: Python, Java, Rust, PHP, TypeScript, JavaScript, HTML, CSS など
+好きなOS: Kali Linux
+```
 
 </details>
 
@@ -82,15 +80,13 @@ shoji.pages.dev/ctf/
 
 <a href="https://shoji.pages.dev/works/"><img src="image/readme/title-works.svg" width="100%" alt="MY WORKS"></a>
 
-| 作品 | 内容 | 種類 | |
-| :-- | :-- | :-- | :-- |
-| **RubyTech** | Ruby をブロックで学ぶための学習コンテンツ | `Web` `App` | [View Site](https://rubycon.pages.dev/) |
-| **SENDMAIL-WEB** | 動作検知メール送信 Web アプリ | `Web` `App` | [View Site](https://contest-winter25-2-5.lifeistech-lesson.jp/) |
-| **Secure Chat** | 安全なチャットアプリ。チャット内容を暗号化 | `Tool` `EXE` `APK` | [詳細](https://shoji.pages.dev/works/#secure-chat) |
-| **GPS ToDo** | 位置連動の忘れ物チェック | `Web` `GPS` | [View Site](https://gps-1hf.pages.dev/) |
-| **SENDMAIL Tool** | 動作検知メール送信ツール（exe 形式） | `Tool` `EXE` | [詳細](https://shoji.pages.dev/works/#sendmail-tool) |
-| **Snake Game** | クラシックなスネークゲーム | `Web` `JavaScript` `Game` | [Play Game](https://shoji1021.github.io/Snake-Game/) |
-| **Digital Clock** | 時間によって背景色が変わるデジタル時計 | `Web` `Utility` | [View Site](https://clock-c5l.pages.dev/) |
+- **[RubyTech](https://rubycon.pages.dev/)**：Ruby をブロックで学ぶための学習コンテンツ `Web` `App`
+- **[SENDMAIL-WEB](https://contest-winter25-2-5.lifeistech-lesson.jp/)**：動作検知メール送信 Web アプリ `Web` `App`
+- **[Secure Chat](https://shoji.pages.dev/works/#secure-chat)**：安全なチャットアプリ。チャット内容を暗号化 `Tool` `EXE` `APK`
+- **[GPS ToDo](https://gps-1hf.pages.dev/)**：位置連動の忘れ物チェック `Web` `GPS`
+- **[SENDMAIL Tool](https://shoji.pages.dev/works/#sendmail-tool)**：動作検知メール送信ツール（exe 形式） `Tool` `EXE`
+- **[Snake Game](https://shoji1021.github.io/Snake-Game/)**：クラシックなスネークゲーム `Web` `JavaScript` `Game`
+- **[Digital Clock](https://clock-c5l.pages.dev/)**：時間によって背景色が変わるデジタル時計 `Web` `Utility`
 
 画面写真つきの一覧と絞り込みは [shoji.pages.dev/works/](https://shoji.pages.dev/works/) にあります。
 
