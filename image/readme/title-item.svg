@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 96" width="840" height="96" role="img" aria-label="MY ITEM">
+<style>text{font-family:ui-monospace,'Cascadia Mono','SF Mono',SFMono-Regular,Menlo,Consolas,'Roboto Mono','DejaVu Sans Mono','Liberation Mono','Courier New',monospace}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes sweep{0%,72%{transform:translateX(-240px);opacity:0}74%{opacity:1}97%{opacity:1}100%{transform:translateX(840px);opacity:0}}
+.c{fill:#39ff14;animation:blink 1s steps(1) infinite}
+.s{animation:sweep 7s linear infinite}
+.t{font-family:'Segoe UI',system-ui,-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI',Meiryo,'Noto Sans JP','Noto Sans CJK JP',sans-serif;font-size:40px;font-weight:800;letter-spacing:.5px;fill:#39ff14;text-anchor:middle}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#39ff14" stop-opacity="0"/><stop offset=".12" stop-color="#39ff14" stop-opacity=".55"/><stop offset=".88" stop-color="#39ff14" stop-opacity=".55"/><stop offset="1" stop-color="#39ff14" stop-opacity="0"/></linearGradient>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#eaffea" stop-opacity="0"/><stop offset=".5" stop-color="#eaffea"/><stop offset="1" stop-color="#eaffea" stop-opacity="0"/></linearGradient>
+<clipPath id="k"><rect width="840" height="96" rx="10"/></clipPath>
+<filter id="glow" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="840" height="96" rx="10" fill="#101010"/>
+<text x="22" y="27" font-size="14" xml:space="preserve"><tspan font-weight="700" fill="#39ff14">guest@shoji</tspan><tspan fill="#8fb98f">:~/item $</tspan></text>
+<rect class="c" x="198.4" y="15" width="8" height="15"/>
+<text class="t" x="420" y="68" filter="url(#glow)">MY ITEM</text>
+<rect x="0" y="93" width="840" height="1.5" fill="url(#l)"/>
+<g clip-path="url(#k)"><rect class="s" x="0" y="92" width="240" height="3" fill="url(#g)"/></g>
+</svg>
