@@ -10,7 +10,7 @@
 @keyframes c1{from{transform:translateX(0)}to{transform:translateX(64.8px)}}
 @keyframes c2{from{transform:translateX(0)}to{transform:translateX(374.4px)}}
 @keyframes glitch{0%,95.4%{opacity:0;transform:translate(0,0)}95.5%{opacity:.85;transform:translate(-7px,2px)}96.6%{opacity:.7;transform:translate(6px,-2px)}97.7%{opacity:.8;transform:translate(-3px,1px)}98.6%,100%{opacity:0;transform:translate(0,0)}}
-text{font-family:ui-monospace,'Cascadia Mono','SF Mono',SFMono-Regular,Menlo,Consolas,'Roboto Mono','DejaVu Sans Mono','Liberation Mono','Courier New',monospace}
+text{font-family:ui-monospace,'Cascadia Mono','SF Mono',SFMono-Regular,Menlo,Consolas,'Roboto Mono','DejaVu Sans Mono','Liberation Mono','Courier New',monospace;font-variant-ligatures:none}
 .rain{font-size:13px;fill:#39ff14;text-anchor:middle;opacity:.42}
 .bl{font-size:16px;fill:#39ff14;animation:show .01s both}
 .boot{opacity:0;animation:hide .3s 2s both}

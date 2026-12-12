@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 494" width="840" height="494" role="img" aria-label="ターミナル: neofetch で自己紹介を表示し、隠しファイル .flag を読もうとして、パスワードを聞かれている">
 <!-- ソースを読みに来た人へ。ようこそ。フラグはここにはありません。10 個ぜんぶ、サイトの中です → https://shoji.pages.dev -->
-<style>text{font-family:ui-monospace,'Cascadia Mono','SF Mono',SFMono-Regular,Menlo,Consolas,'Roboto Mono','DejaVu Sans Mono','Liberation Mono','Courier New',monospace;font-size:15px}
+<style>text{font-family:ui-monospace,'Cascadia Mono','SF Mono',SFMono-Regular,Menlo,Consolas,'Roboto Mono','DejaVu Sans Mono','Liberation Mono','Courier New',monospace;font-size:15px;font-variant-ligatures:none}
 @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
 @keyframes cycle{0%,95.5%{opacity:1}97.5%,100%{opacity:0}}
 .blk{fill:#39ff14;animation:blink 1s steps(1) infinite}

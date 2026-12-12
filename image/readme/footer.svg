@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 128" width="840" height="128" role="img" aria-label="exit — 続きはサイトで: shoji.pages.dev / 実績解除: README を最後まで読んだ">
 <!-- ソースを読みに来た人へ。ようこそ。フラグはここにはありません。10 個ぜんぶ、サイトの中です → https://shoji.pages.dev -->
-<style>text{font-family:ui-monospace,'Cascadia Mono','SF Mono',SFMono-Regular,Menlo,Consolas,'Roboto Mono','DejaVu Sans Mono','Liberation Mono','Courier New',monospace;font-size:15px}
+<style>text{font-family:ui-monospace,'Cascadia Mono','SF Mono',SFMono-Regular,Menlo,Consolas,'Roboto Mono','DejaVu Sans Mono','Liberation Mono','Courier New',monospace;font-size:15px;font-variant-ligatures:none}
 @keyframes show{from{opacity:0}to{opacity:1}}
 @keyframes toast{0%,8%{opacity:0;transform:translateX(34px)}11%,84%{opacity:1;transform:translateX(0)}88%,100%{opacity:0;transform:translateX(34px)}}
 .k{animation:show .01s both}
