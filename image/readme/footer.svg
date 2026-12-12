@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 128" width="840" height="128" role="img" aria-label="exit — 続きはサイトで: shoji.pages.dev / 実績解除: README を最後まで読んだ">
+<!-- ソースを読みに来た人へ。ようこそ。フラグはここにはありません。10 個ぜんぶ、サイトの中です → https://shoji.pages.dev -->
+<style>text{font-family:ui-monospace,'Cascadia Mono','SF Mono',SFMono-Regular,Menlo,Consolas,'Roboto Mono','DejaVu Sans Mono','Liberation Mono','Courier New',monospace;font-size:15px;font-variant-ligatures:none}
+@keyframes show{from{opacity:0}to{opacity:1}}
+@keyframes toast{0%,8%{opacity:0;transform:translateX(34px)}11%,84%{opacity:1;transform:translateX(0)}88%,100%{opacity:0;transform:translateX(34px)}}
+.k{animation:show .01s both}
+.o{animation:show .3s both}
+.toast{animation:toast 14s cubic-bezier(.2,.8,.2,1) infinite}
+.seg{font-size:12px;fill:#8fb98f}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="k"><rect width="840" height="128" rx="10"/></clipPath></defs>
+<g clip-path="url(#k)">
+<rect width="840" height="128" fill="#101010"/>
+<text x="22" y="30" textLength="126" lengthAdjust="spacing"><tspan font-weight="700" fill="#39ff14">guest@shoji:</tspan><tspan fill="#ccffcc">~</tspan><tspan font-weight="700" fill="#39ff14">$</tspan></text>
+<text fill="#ccffcc"><tspan x="157" y="30" class="k" style="animation-delay:1.01s">e</tspan><tspan x="166" y="30" class="k" style="animation-delay:1.12s">x</tspan><tspan x="175" y="30" class="k" style="animation-delay:1.23s">i</tspan><tspan x="184" y="30" class="k" style="animation-delay:1.34s">t</tspan></text>
+<text class="o" style="animation-delay:1.7s" x="22" y="54" fill="#8fb98f">logout</text>
+<text class="o" style="animation-delay:2s" x="22" y="78" fill="#ccffcc" xml:space="preserve">続きはサイトで: <tspan font-weight="700" fill="#39ff14">https://shoji.pages.dev</tspan></text>
+<g class="toast">
+<rect x="540" y="14" width="280" height="62" rx="4" fill="#0a0a0a" stroke="#39ff14"/>
+<rect x="540" y="14" width="4" height="62" fill="#39ff14"/>
+<text x="558" y="39" font-weight="700" fill="#39ff14" style="font-size:14px" textLength="182" lengthAdjust="spacing" xml:space="preserve">実績解除  README READER</text>
+<text x="558" y="62" fill="#ccffcc" style="font-family:'Segoe UI',system-ui,-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI',Meiryo,'Noto Sans JP','Noto Sans CJK JP',sans-serif;font-size:14px">README を最後まで読んだ</text>
+</g>
+<rect x="0" y="100" width="840" height="28" fill="#0a0a0a"/>
+<line x1="0" y1="100" x2="840" y2="100" stroke="#39ff14" stroke-opacity=".38"/>
+<rect x="0" y="100" width="72" height="28" fill="#39ff14"/>
+<text x="12" y="118" font-weight="700" fill="#101010" style="font-size:12px" textLength="50.4" lengthAdjust="spacing">[shoji]</text>
+<text class="seg" x="84" y="118" textLength="79.2" lengthAdjust="spacing">~/README.md</text>
+<line x1="542" y1="100" x2="542" y2="128" stroke="#39ff14" stroke-opacity=".16"/><text class="seg" x="554" y="118" textLength="64.8" lengthAdjust="spacing" xml:space="preserve">flag <tspan font-weight="700" fill="#39ff14">?/10</tspan></text><line x1="631" y1="100" x2="631" y2="128" stroke="#39ff14" stroke-opacity=".16"/><text class="seg" x="643" y="118" textLength="50.4" lengthAdjust="spacing" xml:space="preserve">rain <tspan font-weight="700" fill="#39ff14">on</tspan></text><line x1="705" y1="100" x2="705" y2="128" stroke="#39ff14" stroke-opacity=".16"/><text class="seg" x="717" y="118" textLength="64.8" lengthAdjust="spacing" xml:space="preserve">sound <tspan font-weight="700" fill="#39ff14">off</tspan></text><line x1="794" y1="100" x2="794" y2="128" stroke="#39ff14" stroke-opacity=".16"/><text class="seg" x="806" y="118" textLength="21.6" lengthAdjust="spacing" xml:space="preserve"><tspan font-weight="700" fill="#39ff14">EOF</tspan></text>
+</g>
+</svg>
